@@ -1,0 +1,15 @@
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 16px 24px;
+    transition: all 0.3s ease;
+    background-color: orange;
+    z-index: 1100;
+}
+
+.top-nav.scrolled {
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
